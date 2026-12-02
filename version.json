@@ -4,5 +4,28 @@
   "urls": [
     "https://github.com/hugobrt/DATA/releases/download/DATA/setup.zip.001",
     "https://github.com/hugobrt/DATA/releases/download/DATA/setup.zip.002"
+  ],
+  "content": [
+    "2022 Scania NextGen 660 DC16 V8 — EVO 3",
+    "2019 Scania NextGen 500 DC13 — EVO 3",
+    "2018 Mercedes-Benz 480 OM471 — EVO 1",
+    "2020 Mercedes-Benz 460 OM470 — EVO 3",
+    "2011 Mercedes-Benz 440 OM501 — EVO 3",
+    "2023 Volvo FH5 D13TC — EVO 3",
+    "2020 MAN TG3 D2676 — EVO 1",
+    "2020 MAN TG2 D2676 — EVO 1",
+    "2023 Scania NG SUPER 460 DC13S — EVO 3",
+    "2019 MAN TG2 D2676 — EVO 4 (new)"
+  ],
+  "history": [
+    { "version": "v3.4.2", "date": "02/12/2026", "text": "Create Drt pack installer (sound not change)" },
+    { "version": "v3.4", "date": "08/11/2026", "text": "Support 1.62 + New sound MAN TG2 D2676 (EVO 4)" },
+    { "version": "v3.3", "date": "17/09/2026", "text": "Support 1.61" },
+    { "version": "v3.2", "date": "14/09/2026", "text": "Support 1.60 — Update all sound of Max2712 / add New sound-pack Scania DC 13 NG SUPER" },
+    { "version": "v2.1", "date": "", "text": "Support 1.58" },
+    { "version": "v2.0", "date": "", "text": "Support 1.58" },
+    { "version": "v1.1.1", "date": "", "text": "Support 1.57" },
+    { "version": "v1.1", "date": "", "text": "Support 1.56" },
+    { "version": "v1.0", "date": "", "text": "First Version" }
   ]
 }
